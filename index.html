@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Proyek1</title>
+    <!-- Link Bootstrap CSS -->
+    <link
+      href="vendor/bootstrap-5.2.3-dist/css/bootstrap.css"
+      rel="stylesheet"
+    />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .bg-section {
+        background-image: url("img/backGround1.png"); /* ganti dengan path gambarmu */
+        background-size: cover; /* supaya penuh */
+        background-position: center; /* agar fokus di tengah */
+        background-repeat: no-repeat; /* supaya tidak diulang */
+        height: 115vh; /* tinggi layar penuh */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      html,
+      body {
+        overflow-x: hidden; /* Mencegah scroll horizontal */
+      }
+
+      .col-custom {
+        flex: 0 0 auto;
+        width: 4.33333333%;
+      }
+
+      .custom-title {
+        font-size: 14rem;
+      }
+
+      @media (max-width: 768px) {
+        .custom-title {
+          font-size: 4rem;
+        }
+      }
+
+      .img-custom {
+        width: 530px;
+      }
+      
+      @media (max-width: 768px) {
+        .img-custom {
+          width: 160px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container-fluid custom-height" style="background-color: black">
+      <div class="row">
+        <div class="col-1" style="padding-left: 4%">
+          <img src="img/logo.png" width="90" />
+        </div>
+        <div class="col-6 text-start" style="padding-right: 40px">
+          <h4 class="fw-bold text-white" style="padding-top: 2%">
+            CHRISTO PASARIBU
+          </h4>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid" style="background-color: black">
+      <div class="row">
+        <div class="col-7">
+          <div class="row">
+            <div class="col-12" style="padding-left: 29%">
+              <h1 class="fw-bold text-white custom-title">FIND</h1>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-12" style="padding-left: 43%">
+              <h1 class="fw-bold text-white custom-title">YOUR</h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4" style="padding-top: 3%; padding-right: 10%">
+          <img class="img-custom" src="Proyek Sederhana/kaos.png" width="530px" />
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="col-4">
+          <h4 class="text-white offset-4">
+            <br /><br /><br /><br />Check out our Captivating <br />Cities shirt
+            collection
+          </h4>
+        </div>
+        <div class="col-4">
+          <h1 class="fw-bold text-white offset-1 custom-title">
+            VIBE
+          </h1>
+        </div>
+        <div
+          class="col-2 offset-1 d-flex justify-content-center align-items-center rounded-circle border border-white text-white fw-bold border-3 text-center"
+          style="
+            height: 150px;
+            width: 150px;
+            margin-top: 60px;
+            padding-left: 14px;
+            padding-top: 7px;
+          "
+        >
+          <h4>EXPLORE HERE</h4>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="container-fluid bg-section"
+      style="height: 1000px"
+      data-aos="zoom-in"
+      data-aos-duration="1300"
+      data-aos-once="false"
+    >
+      <div class="container-fluid">
+        <div class="row" style="margin-top: 460px; margin-left: 60px">
+          <div class="col-6">
+            <h1 class="text-white fw-bold" style="font-size: 9rem">
+              WE'RE PROUD OF OUR ROOTS
+            </h1>
+          </div>
+          <div class="col-4" style="margin-top: 143px; margin-left: 235px">
+            <p class="text-white" style="font-size: 30px; text-align: justify">
+              "We don’t just sell products — we deliver experiences. What makes
+              us different is our commitment to quality, innovation, and
+              authenticity. From unique designs and sustainable materials to
+              global recognition and loyal communities, we stand out in a
+              crowded market. This is more than a brand — it’s a movement."
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid bg-black" style="height: 1000px">
+      <div class="container-fluid">
+        <div class="row">
+          <div class="col-12">
+            <h1
+              class="text-white fw-bold text-end"
+              style="font-size: 9rem; margin-right: 70px"
+              data-aos="zoom-out-left"
+              data-aos-duration="1000"
+            >
+              WE'RE<br />
+              PROUD OF<br />
+              OUR CLOTHES
+            </h1>
+          </div>
+        </div>
+
+        <br />
+        <br />
+        <br />
+        <div class="row" style="margin-top: 130px">
+          <div
+            class="col-4 text-center"
+            data-aos="slide-right"
+            data-aos-duration="600"
+          >
+            <div class="row">
+              <div class="col-12">
+                <img src="img/logo2-removebg-preview.png" width="200" />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <h3 class="text-white fw-bold">DESIGNED BY LOCALS</h3>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-4 text-center"
+            style="padding-top: 3px"
+            data-aos="slide-up"
+            data-aos-duration="600"
+          >
+            <div class="row">
+              <div class="col-12">
+                <img src="img/logo3-removebg-preview.png" width="200" />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <h3 class="text-white fw-bold">INCLUSIVE SIZES</h3>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-4 text-center"
+            style="padding-top: 15px"
+            data-aos="slide-left"
+            data-aos-duration="600"
+          >
+            <div class="row">
+              <div class="col-12">
+                <img src="img/logo4-removebg-preview.png" width="200" />
+              </div>
+            </div>
+            <div class="row">
+              <div class="col-12">
+                <h3 class="text-white fw-bold">ECO-FRIENDLY PACKING</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-fluid bg-black" style="padding-top: 10%">
+      <div class="row">
+        <div class="col-12" style="margin-left: 80px">
+          <h1
+            class="text-white fw-bold"
+            style="font-size: 9rem"
+            data-aos="zoom-out-right"
+            data-aos-duration="1000"
+          >
+            NEW ARRIVALS
+          </h1>
+        </div>
+      </div>
+      <div class="row" style="margin-left: 80px; margin-right: 80px">
+        <div
+          class="col-3 border border-white"
+          style="border-radius: 20px"
+          data-aos="flip-down"
+          data-aos-duration="500"
+          data-aos-delay="400"
+        >
+          <div class="row">
+            <div class="col-12 text-center">
+              <img class="py-4" src="img/kaos2.png" />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-8">
+              <p class="text-white text-start" style="font-size: 25px">
+                City of Shirts
+              </p>
+            </div>
+            <div class="col-4">
+              <p class="text-white text-end" style="font-size: 25px">$20.00</p>
+            </div>
+            <hr style="margin-bottom: 10px" />
+          </div>
+        </div>
+        <div
+          class="col-3 border border-white"
+          style="border-radius: 20px; margin-left: 13%"
+          data-aos="flip-down"
+          data-aos-duration="500"
+          data-aos-delay="550"
+        >
+          <div class="row">
+            <div class="col-12 text-center">
+              <img class="py-4" src="img/hoodie.png" />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-8">
+              <p class="text-white text-start" style="font-size: 25px">
+                Street Smart Hoodie
+              </p>
+            </div>
+            <div class="col-4">
+              <p class="text-white text-end" style="font-size: 25px">$25.00</p>
+            </div>
+            <hr style="margin-bottom: 10px" />
+          </div>
+        </div>
+
+        <div
+          class="col-3 border border-white"
+          style="border-radius: 20px; margin-left: 11%"
+          data-aos="flip-down"
+          data-aos-duration="500"
+          data-aos-delay="700"
+        >
+          <div class="row">
+            <div class="col-12 text-center">
+              <img class="py-4" src="img/sweater.png" />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-8">
+              <p class="text-white text-start" style="font-size: 25px">
+                Urban Sweat Shirt
+              </p>
+            </div>
+            <div class="col-4">
+              <p class="text-white text-end" style="font-size: 25px">$30.00</p>
+            </div>
+            <hr style="margin-bottom: 10px" />
+          </div>
+        </div>
+      </div>
+      <div
+        class="row"
+        style="margin-left: 80px; margin-right: 80px; margin-top: 3%"
+      >
+        <div
+          class="col-3 border border-white"
+          style="border-radius: 20px"
+          data-aos="flip-down"
+          data-aos-duration="500"
+          data-aos-delay="850"
+        >
+          <div class="row">
+            <div class="col-12 text-center">
+              <img
+                class="py-4"
+                src="img/sneakers-removebg-preview.png"
+                width="272"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-8">
+              <p class="text-white text-start" style="font-size: 25px">
+                White Sneakers
+              </p>
+            </div>
+            <div class="col-4">
+              <p class="text-white text-end" style="font-size: 25px">$20.00</p>
+            </div>
+            <hr style="margin-bottom: 10px" />
+          </div>
+        </div>
+        <div
+          class="col-3 border border-white"
+          style="border-radius: 20px; margin-left: 13%"
+          data-aos="flip-down"
+          data-aos-duration="500"
+          data-aos-delay="1000"
+        >
+          <div class="row">
+            <div class="col-12 text-center">
+              <img
+                class="py-4"
+                src="img/training-removebg-preview.png"
+                width="273"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-8">
+              <p class="text-white text-start" style="font-size: 25px">
+                Loose Fit White
+              </p>
+            </div>
+            <div class="col-4">
+              <p class="text-white text-end" style="font-size: 25px">$25.00</p>
+            </div>
+            <hr style="margin-bottom: 10px" />
+          </div>
+        </div>
+
+        <div
+          class="col-3 border border-white"
+          style="border-radius: 20px; margin-left: 11%"
+          data-aos="flip-down"
+          data-aos-duration="500"
+          data-aos-delay="1150"
+        >
+          <div class="row">
+            <div class="col-12 text-center">
+              <img
+                class="py-4"
+                src="img/tracksuit-removebg-preview.png"
+                width="273"
+              />
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-8">
+              <p class="text-white text-start" style="font-size: 25px">
+                Tracksuit Rare White
+              </p>
+            </div>
+            <div class="col-4">
+              <p class="text-white text-end" style="font-size: 25px">$30.00</p>
+            </div>
+            <hr style="margin-bottom: 10px" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="container-fluid bg-black"
+      style="padding-top: 15%; height: 950px"
+    >
+      <div class="row" style="margin-left: 3%">
+        <div
+          class="col-3"
+          style="padding-top: 10%"
+          data-aos="fade-down"
+          data-aos-duration="600"
+        >
+          <h1 class="text-white fw-bold" style="font-size: 9rem">PRESS</h1>
+        </div>
+
+        <div
+          class="col-9"
+          style="padding-left: 38%"
+          data-aos="fade-down"
+          data-aos-duration="600"
+          data-aos-delay="400"
+        >
+          <p class="text-white text-start" style="font-size: 27px">
+            "This brand revolutionizes urban fashion with bold statements and
+            ethical practices"
+          </p>
+          <br />
+          <h4
+            class="text-white text-start"
+            style="font-size: 40px; font-weight: bold"
+          >
+            YOUTH CULTURE MAGANIZE
+          </h4>
+          <hr style="color: white" />
+          <p class="text-white text-start" style="font-size: 27px">
+            "Not just a label, it's a lifestyle. Every design tells a story."
+          </p>
+          <br />
+          <h4
+            class="text-white text-start"
+            style="font-size: 40px; font-weight: bold"
+          >
+            STREETWEAR DAILY
+          </h4>
+          <hr style="color: white" />
+          <p class="text-white text-start" style="font-size: 27px">
+            "A unique blend of culture and creativity. One of the brands to
+            watch this year."
+          </p>
+          <br />
+          <h4
+            class="text-white text-start"
+            style="font-size: 40px; font-weight: bold"
+          >
+            IDEA MEDIA
+          </h4>
+        </div>
+      </div>
+    </div>
+
+    <div
+      class="container-fluid"
+      style="height: 950px"
+      data-aos="slide-up"
+      data-aos-duration="500"
+    >
+      <div class="row" style="padding-top: 5%; margin-left: 3%">
+        <div class="col-12">
+          <h1 class="text-black fw-bold" style="font-size: 9rem">
+            REACH OUT FOR <br />INQUIRIES
+          </h1>
+        </div>
+      </div>
+      <br />
+      <br />
+      <br />
+      <br />
+      <div class="row" style="margin-left: 3%">
+        <div class="col-4">
+          <div class="row">
+            <div class="col-12">
+              <h4>PHONE</h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <h4>+62 813-9075-4645</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="row">
+            <div class="col-12">
+              <h4>EMAIL</h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <h4>christopasaribu90@gmail.com</h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="row">
+            <div class="col-12">
+              <h4>SOCIAL</h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-custom">
+              <img src="img/icons8-instagram-24.png" width="33" />
+            </div>
+            <div class="col-7" style="padding-left: 20px">
+              <h4>_cristopasaribu</h4>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <br />
+      <br />
+      <br />
+      <br />
+      <div class="row" style="margin-right: 1%">
+        <div class="col-12 text-end">
+          <h1 class="text-black fw-bold" style="font-size: 9rem">
+            AND PARTNERSHIPS
+          </h1>
+        </div>
+      </div>
+    </div>
+
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
